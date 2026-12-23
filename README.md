@@ -6,7 +6,7 @@
 
 ![Work](https://skillicons.dev/icons?i=c,cmake,docker,linux,git,jenkins,githubactions,python&theme=dark&perline=8)
 
-### [Almora POS](https://www.almorapos.com)
+### I also build [Almora POS](https://www.almorapos.com)
 
 A point of sale for restaurants on desktop, web, and mobile.
 
